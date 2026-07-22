@@ -16,6 +16,8 @@ Test fixtures for use by clients are available for each release on the [Github r
 
 ### 📋 Misc
 
+- 🐞 Fix `eest` CLI commands (`info`, `clean`, `make`) crashing with `UnicodeEncodeError` on Windows consoles that use a legacy code page (e.g. `cp1252`) by reconfiguring the output streams to UTF-8 ([#XXXX](https://github.com/ethereum/execution-spec-tests/pull/XXXX)).
+
 ### 🧪 Test Cases
 
 - 🐞Fix BALs opcode OOG test vectors by updating the Amsterdam commit hash in specs and validating appropriately on the testing side ([#2293](https://github.com/ethereum/execution-spec-tests/pull/2293)).
